@@ -22,7 +22,7 @@ const staticMenu = [
   { category: "Cubetazos", name: "Presidente (6 unidades)", image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=85" },
   { category: "Cubetazos", name: "Modelo (6 unidades)", image: "https://images.unsplash.com/photo-1618183479302-1e0aa382c36b?auto=format&fit=crop&w=900&q=85" },
   { category: "Cubetazos", name: "Modelo Negra (6 unidades)", image: "https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=900&q=85" },
-  { category: "Cubetazos", name: "Corona (6 unidades)", image: "https://images.unsplash.com/photo-1577133803904-1de6f0b76b00?auto=format&fit=crop&w=900&q=85" },
+  { category: "Cubetazos", name: "Corona (6 unidades)", image: "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=900&q=85" },
   { category: "Shots", name: "Tequila Patrón", image: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=85" },
   { category: "Vinos", name: "Sin Fronteras Cabernet", image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85" },
   { category: "Vinos", name: "Casillero del Diablo", image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=85" },
