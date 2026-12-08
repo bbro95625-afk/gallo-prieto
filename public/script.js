@@ -60,51 +60,13 @@ function renderMenu(category) {
     const price = item.price == null ? "" : `<strong>RD$ ${item.price}</strong>`;
 
     return `
-    <article class="menu-card menu-card-clickable" tabindex="0" role="button" aria-label="Ver foto de ${item.name}" data-menu-name="${item.name}">
+    <article class="menu-card">
       ${image}
       <div class="menu-card-content">
         <div>
-          <h3>${item.name}</h3>
-
-          function getCategoryImage(category) {
-            const categoryImages = {
-              Bebidas: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
-              Cubetazos: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=85",
-              Shots: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=85",
-              Vinos: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85"
-            };
-            return categoryImages[category] || categoryImages.Bebidas;
-          }
-
-          function openMenuModal(item) {
-            menuModalImage.src = item.image || getCategoryImage(item.category);
-            menuModalImage.alt = item.name;
-            menuModalCategory.textContent = item.category;
-            menuModalTitle.textContent = item.name;
-            menuModalDescription.textContent = item.description || `Vista de ${item.name}.`;
-            menuModal.showModal();
-          }
-
-          menuGrid.addEventListener("click", (event) => {
-            const card = event.target.closest(".menu-card-clickable");
-            if (!card) return;
-            const item = menuItems.find((menuItem) => menuItem.name === card.dataset.menuName);
-            if (item) openMenuModal(item);
-          });
-
-          menuGrid.addEventListener("keydown", (event) => {
-            if (event.key !== "Enter" && event.key !== " ") return;
-            const card = event.target.closest(".menu-card-clickable");
-            if (!card) return;
-            event.preventDefault();
-            const item = menuItems.find((menuItem) => menuItem.name === card.dataset.menuName);
-            if (item) openMenuModal(item);
-          });
-
-          menuModalClose.addEventListener("click", () => menuModal.close());
-          menuModal.addEventListener("click", (event) => {
-            if (event.target === menuModal) menuModal.close();
-          });</h3>
+          <button class="menu-item-open" type="button" data-menu-name="${item.name}" aria-label="Ver foto de ${item.name}">
+            <h3>${item.name}</h3>
+          </button>
           ${item.description ? `<p>${item.description}</p>` : ""}
         </div>
         ${price}
@@ -113,6 +75,37 @@ function renderMenu(category) {
   `;
   }).join("");
 }
+
+function getCategoryImage(category) {
+  const categoryImages = {
+    Bebidas: "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
+    Cubetazos: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=85",
+    Shots: "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=85",
+    Vinos: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85"
+  };
+  return categoryImages[category] || categoryImages.Bebidas;
+}
+
+function openMenuModal(item) {
+  menuModalImage.src = item.image || getCategoryImage(item.category);
+  menuModalImage.alt = item.name;
+  menuModalCategory.textContent = item.category;
+  menuModalTitle.textContent = item.name;
+  menuModalDescription.textContent = item.description || `Vista de ${item.name}.`;
+  menuModal.showModal();
+}
+
+menuGrid.addEventListener("click", (event) => {
+  const button = event.target.closest(".menu-item-open");
+  if (!button) return;
+  const item = menuItems.find((menuItem) => menuItem.name === button.dataset.menuName);
+  if (item) openMenuModal(item);
+});
+
+menuModalClose.addEventListener("click", () => menuModal.close());
+menuModal.addEventListener("click", (event) => {
+  if (event.target === menuModal) menuModal.close();
+});
 
 filters.forEach((filter) => {
   filter.addEventListener("click", () => {
