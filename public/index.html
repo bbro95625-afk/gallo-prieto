@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gallo Prieto Bar & Restaurant, en Avenida Duarte 259, Navarrete, Santiago.">
+  <title>Gallo Prieto | Bar & Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">GP</span>
+      <span>Gallo Prieto</span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#menu">Menú</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-button" href="https://wa.me/18493884239?text=Hola%2C%20quiero%20reservar%20una%20mesa" target="_blank" rel="noopener noreferrer">Reservar mesa</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">Bar & Restaurant · Navarrete</p>
+        <h1>Buenos momentos<br><em>se comparten.</em></h1>
+        <p class="hero-text">Te esperamos en Avenida Duarte para comer, brindar y compartir.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#categorias">Explora la carta <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="#contacto">Cómo llegar</a>
+        </div>
+      </div>
+      <p class="hero-note">Gallo Prieto <span>·</span> Navarrete, Santiago</p>
+    </section>
+
+    <section class="categories" id="categorias" aria-labelledby="categories-title">
+      <div class="categories-heading">
+        <p class="eyebrow">De nuestra barra</p>
+        <h2 id="categories-title">¿Qué vas a tomar?</h2>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#menu" data-menu-category="Bebidas">
+          <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy">
+          <span class="category-card-label"><span>Bebidas</span><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="category-card" href="#menu" data-menu-category="Cubetazos">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy">
+          <span class="category-card-label"><span>Cubetazos</span><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="category-card" href="#menu" data-menu-category="Vinos">
+          <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy">
+          <span class="category-card-label"><span>Vinos</span><span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="story" id="nosotros">
+      <div class="story-images">
+        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=85" alt="Interior acogedor del restaurante">
+        <div class="story-card">
+          <span>01</span>
+          <p>Hecho aquí,<br>disfrutado juntos.</p>
+        </div>
+      </div>
+      <div class="story-content">
+        <p class="eyebrow">Nuestra casa</p>
+        <h2>Un lugar para<br>compartir.</h2>
+        <p>Gallo Prieto Bar & Restaurant está en Navarrete, Santiago. Ven a disfrutar y a pasar un buen rato con nosotros.</p>
+        <a class="text-link" href="#menu">Descubre nuestros platos <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Bebidas, cubetazos, shots y vinos</p>
+          <h2>Nuestra carta</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar menú">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Cubetazos">Cubetazos</button>
+          <button class="filter" data-category="Shots">Shots</button>
+          <button class="filter" data-category="Bebidas">Bebidas</button>
+          <button class="filter" data-category="Vinos">Vinos</button>
+        </div>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite">
+        <p class="loading">Preparando la carta…</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div>
+        <p class="eyebrow">Te esperamos</p>
+        <h2>Ven a compartir<br>nuestra mesa.</h2>
+      </div>
+      <div class="contact-details">
+        <div>
+          <small>UBICACIÓN</small>
+          <p><a id="address" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Duarte+259%2C+Navarrete%2C+Santiago%2C+Rep%C3%BAblica+Dominicana" target="_blank" rel="noopener noreferrer">Avenida Duarte 259, Navarrete, Santiago, República Dominicana</a></p>
+        </div>
+        <div>
+          <small>RESERVACIONES</small>
+          <p><a id="phone" href="tel:+18493884239">+1 849-388-4239</a></p>
+          <a class="contact-whatsapp" href="https://wa.me/18493884239?text=Hola%2C%20quiero%20reservar%20una%20mesa" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand brand-footer" href="#inicio"><span class="brand-mark">GP</span><span>Gallo Prieto</span></a>
+    <p>© 2026 Gallo Prieto. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js?v=food-trail"></script>
+</body>
+</html>

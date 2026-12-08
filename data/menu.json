@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Bebidas",
+    "name": "Refrescos",
+    "description": "Coca-Cola y 7UP."
+  },
+  {
+    "category": "Bebidas",
+    "name": "Club Soda Canada Dry"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Canada Dry"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Frozen",
+    "description": "Sabores: fresa, chinola o limón."
+  },
+  {
+    "category": "Bebidas",
+    "name": "Jugos naturales",
+    "description": "Sabores: chinola, tamarindo o piña."
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Presidente normal (6 unidades)"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Presidente (6 unidades)"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Modelo (6 unidades)"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Modelo Negra (6 unidades)"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Corona (6 unidades)"
+  },
+  {
+    "category": "Shots",
+    "name": "Tequila Patrón"
+  },
+  {
+    "category": "Vinos",
+    "name": "Sin Fronteras Cabernet"
+  },
+  {
+    "category": "Vinos",
+    "name": "Casillero del Diablo"
+  },
+  {
+    "category": "Vinos",
+    "name": "Carlo Rossi",
+    "description": "Rosa y tinto."
+  }
+]
