@@ -10,6 +10,7 @@ const menu = require("./data/menu.json");
 
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
+app.use("/data", express.static(path.join(__dirname, "data")));
 
 app.get("/api/menu", (req, res) => {
   res.json(menu);

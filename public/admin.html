@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Administración | Gallo Prieto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=restaurant-preview-2">
+  <link rel="stylesheet" href="admin.css?v=1">
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">GP</span>
+      <span>Gallo Prieto <small>Administración</small></span>
+    </a>
+    <a href="index.html">Volver al sitio <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="admin-shell">
+    <section class="admin-intro">
+      <p class="eyebrow">Panel privado</p>
+      <h1>Administración</h1>
+      <p>Gestiona la carta, artistas, eventos, galería y opiniones. El acceso se valida en Supabase y las tablas están protegidas por RLS.</p>
+    </section>
+
+    <section class="admin-login-card" id="admin-login-panel">
+      <h2>Iniciar sesión</h2>
+      <p id="admin-setup-note">Primero crea la cuenta en Supabase Authentication, ejecuta <code>supabase/schema.sql</code> y autoriza el UUID de esa cuenta en <code>public.admin_users</code>. Este panel no crea cuentas.</p>
+      <form id="admin-login-form">
+        <label for="admin-email">Correo electrónico</label>
+        <input id="admin-email" type="email" autocomplete="username" required>
+        <label for="admin-password">Contraseña</label>
+        <input id="admin-password" type="password" autocomplete="current-password" required>
+        <button class="button button-primary" type="submit">Entrar</button>
+      </form>
+      <p class="admin-status" id="admin-login-status" role="status"></p>
+    </section>
+
+    <section class="admin-dashboard" id="admin-dashboard" hidden>
+      <div class="admin-toolbar">
+        <p id="admin-welcome">Sesión administrativa activa</p>
+        <button class="admin-secondary-button" id="admin-logout" type="button">Cerrar sesión</button>
+      </div>
+      <nav class="admin-tabs" aria-label="Secciones administrativas">
+        <button type="button" class="admin-tab active" data-tab="products">Menú</button>
+        <button type="button" class="admin-tab" data-tab="artists">Artistas</button>
+        <button type="button" class="admin-tab" data-tab="events">Eventos</button>
+        <button type="button" class="admin-tab" data-tab="gallery">Galería</button>
+        <button type="button" class="admin-tab" data-tab="reviews">Opiniones</button>
+      </nav>
+
+      <section class="admin-panel active" id="panel-products">
+        <div class="admin-panel-heading">
+          <div><p class="eyebrow">Catálogo</p><h2>Productos del menú</h2></div>
+          <button type="button" class="admin-secondary-button" id="import-menu">Importar catálogo local</button>
+        </div>
+        <form class="admin-form" id="product-form">
+          <input type="hidden" name="id">
+          <label>Nombre<input name="name" maxlength="100" required></label>
+          <label>Categoría<input name="category" maxlength="60" list="menu-category-options" required></label>
+          <datalist id="menu-category-options">
+            <option>Entradas</option><option>Platos principales</option><option>Carnes y pollo</option>
+            <option>Especialidades</option><option>Bebidas</option><option>Otros platos</option>
+          </datalist>
+          <label>Descripción<textarea name="description" maxlength="800"></textarea></label>
+          <label>Precio (RD$; dejar vacío si no está confirmado)<input name="price" type="number" min="0" step="0.01"></label>
+          <label>Fotografía<input name="image" type="file" accept="image/jpeg,image/png,image/webp"></label>
+          <label>O URL de fotografía<input name="image_url" type="url" maxlength="1000"></label>
+          <label class="admin-checkbox"><input name="is_illustrative" type="checkbox" checked> La imagen es ilustrativa</label>
+          <label class="admin-checkbox"><input name="is_published" type="checkbox" checked> Publicar producto</label>
+          <div class="admin-form-actions"><button class="button button-primary" type="submit">Guardar producto</button><button class="admin-secondary-button" type="reset">Limpiar</button></div>
+          <p class="admin-status" id="product-status" role="status"></p>
+        </form>
+        <div class="admin-list" id="product-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-artists" hidden>
+        <div class="admin-panel-heading"><div><p class="eyebrow">Escenario</p><h2>Artistas</h2></div></div>
+        <form class="admin-form" id="artist-form">
+          <input type="hidden" name="id">
+          <label>Nombre artístico<input name="name" maxlength="100" required></label>
+          <label>Descripción breve<textarea name="bio" maxlength="1200"></textarea></label>
+          <label>URL de fotografía oficial<input name="image_url" type="url" maxlength="1000"></label>
+          <label class="admin-checkbox"><input name="is_published" type="checkbox"> Publicar artista</label>
+          <div class="admin-form-actions"><button class="button button-primary" type="submit">Guardar artista</button><button class="admin-secondary-button" type="reset">Limpiar</button></div>
+          <p class="admin-status" id="artist-status" role="status"></p>
+        </form>
+        <div class="admin-list" id="artist-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-events" hidden>
+        <div class="admin-panel-heading"><div><p class="eyebrow">Cartelera</p><h2>Eventos</h2></div></div>
+        <form class="admin-form" id="event-form">
+          <input type="hidden" name="id">
+          <label>Título del evento<input name="title" maxlength="120" required></label>
+          <label>Artista<select name="artist_id" id="event-artist"><option value="">Artista por confirmar</option></select></label>
+          <label>Fecha y hora<input name="starts_at" type="datetime-local" required></label>
+          <label>Descripción<textarea name="description" maxlength="1200"></textarea></label>
+          <label>Estado<select name="status"><option value="draft">Borrador</option><option value="published">Publicado</option><option value="completed">Realizado</option><option value="cancelled">Cancelado</option></select></label>
+          <div class="admin-form-actions"><button class="button button-primary" type="submit">Guardar evento</button><button class="admin-secondary-button" type="reset">Limpiar</button></div>
+          <p class="admin-status" id="event-status" role="status"></p>
+        </form>
+        <div class="admin-list" id="event-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-gallery" hidden>
+        <div class="admin-panel-heading"><div><p class="eyebrow">Fotografías</p><h2>Galería</h2></div></div>
+        <form class="admin-form" id="gallery-form">
+          <input type="hidden" name="id">
+          <label>Categoría<select name="category" required><option value="platos">Platos</option><option value="restaurante">Restaurante</option><option value="eventos">Eventos</option><option value="musica">Música</option></select></label>
+          <label>Texto alternativo<input name="alt_text" maxlength="180" required></label>
+          <label>Fotografía (opcional al editar)<input name="image" type="file" accept="image/jpeg,image/png,image/webp"></label>
+          <small class="admin-form-hint">Al editar, deja el campo vacío para conservar la foto actual o elige otra para reemplazarla.</small>
+          <label class="admin-checkbox"><input name="is_illustrative" type="checkbox"> Fotografía real y confirmada del restaurante</label>
+          <label class="admin-checkbox"><input name="is_published" type="checkbox"> Publicar en la galería</label>
+          <div class="admin-form-actions"><button class="button button-primary" id="gallery-submit" type="submit">Subir fotografía</button><button class="admin-secondary-button" type="reset">Limpiar</button></div>
+          <p class="admin-status" id="gallery-status" role="status"></p>
+        </form>
+        <div class="admin-list" id="gallery-list"></div>
+      </section>
+
+      <section class="admin-panel" id="panel-reviews" hidden>
+        <div class="admin-panel-heading"><div><p class="eyebrow">Moderación</p><h2>Opiniones</h2></div></div>
+        <p class="admin-panel-note">Las reseñas nuevas quedan pendientes hasta que un administrador las apruebe.</p>
+        <div class="admin-list" id="review-admin-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="admin.js?v=1"></script>
+</body>
+</html>
