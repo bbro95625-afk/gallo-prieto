@@ -90,8 +90,9 @@ async function loadMenu() {
   }
 
   try {
-    let response = await fetch("/api/menu");
-    if (!response.ok) response = await fetch("./data/menu.json");
+    let response;
+    if (isLocalPreview) response = await fetch("/api/menu");
+    if (!response || !response.ok) response = await fetch("./data/menu.json");
     if (!response.ok) response = await fetch("../data/menu.json");
     if (!response.ok) throw new Error(`No se pudo cargar el menú (${response.status})`);
     const items = await response.json();
