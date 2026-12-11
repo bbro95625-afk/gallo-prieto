@@ -59,6 +59,7 @@ El panel permite crear, editar y eliminar productos, artistas, eventos y fotogra
 
 - `public/`: interfaz, estilos y JavaScript del sitio.
 - `public/admin.html`: panel privado de administración.
+- `docs/`: copia estática publicada por GitHub Pages; mantenerla sincronizada con `public/` y `data/menu.json`.
 - `data/menu.json`: catálogo editable de productos.
 - `src/`: rutas y controlador Express.
 - `server.js`: servidor de desarrollo local.
@@ -67,4 +68,4 @@ El panel permite crear, editar y eliminar productos, artistas, eventos y fotogra
 
 ## Sitio público
 
-La página está publicada en [GitHub Pages](https://bbro95625-afk.github.io/gallo-prieto/). GitHub Pages sirve el frontend estático; Express solo se ejecuta en local. Cuando no hay productos publicados en Supabase, la carta usa `data/menu.json` como catálogo de referencia.
+La página está publicada en [GitHub Pages](https://bbro95625-afk.github.io/gallo-prieto/), configurado para publicar `docs/`. Esta carpeta contiene la versión estática del frontend; Express solo se ejecuta en local. El menú estático de respaldo se encuentra en `docs/data/menu.json`.

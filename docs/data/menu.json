@@ -1,0 +1,154 @@
+[
+  {
+    "category": "Especialidades",
+    "name": "Mofongo",
+    "description": "Descripción pendiente de confirmación.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Especialidades",
+    "name": "Tacos",
+    "description": "Descripción pendiente de confirmación.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Carnes y pollo",
+    "name": "Pollo",
+    "description": "Preparación y acompañamientos por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Carnes y pollo",
+    "name": "Chorizo",
+    "description": "Preparación y acompañamientos por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Entradas",
+    "name": "Canapés",
+    "description": "Variedades y detalles por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Refrescos",
+    "description": "Coca-Cola y 7UP.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1581636625402-29b2a704ef13?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Club Soda Canada Dry",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Canada Dry",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Frozen",
+    "description": "Sabores: fresa, chinola o limón.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Bebidas",
+    "name": "Jugos naturales",
+    "description": "Sabores: chinola, tamarindo o piña.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Presidente normal (6 unidades)",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Presidente (6 unidades)",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Modelo (6 unidades)",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1618183479302-1e0aa382c36b?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Modelo Negra (6 unidades)",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Cubetazos",
+    "name": "Corona (6 unidades)",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Shots",
+    "name": "Tequila Patrón",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Vinos",
+    "name": "Sin Fronteras Cabernet",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Vinos",
+    "name": "Casillero del Diablo",
+    "description": "Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  },
+  {
+    "category": "Vinos",
+    "name": "Carlo Rossi",
+    "description": "Rosa y tinto. Precio por confirmar.",
+    "price": null,
+    "image": "https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=900&q=85",
+    "imageNote": "Foto ilustrativa"
+  }
+]
